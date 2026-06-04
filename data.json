@@ -1,0 +1,30 @@
+{
+  "summary": "You've just initialized your Fulcra environment and started tracking! Your Skill Impact/Effort matrix has its first entry ('Onboarding skill' logged as High Impact/High Effort), and Treecle has actively completed 4 background setup tasks.",
+  "timelines": [
+    {
+      "id": "ScaleAnnotation/8b0d8d09-779f-4034-b1a2-ae695e435336",
+      "title": "Skill Impact/Effort",
+      "description": "Log new agent skills to prioritize effort vs benefit.",
+      "icon": "☄️",
+      "color": "#99e3ab",
+      "data": "timeline_impact.jsonl"
+    },
+    {
+      "id": "NumericAnnotation/8039651f-68e5-4388-a9eb-977ac100299a",
+      "title": "Agent Tasks Completed",
+      "description": "A log of discrete actions the agent has successfully finished on the user's behalf.",
+      "icon": "🤖",
+      "color": "#a8c0ff",
+      "data": "timeline_tasks.jsonl"
+    },
+    {
+      "id": "MomentAnnotation/743d7862-988e-414b-9cec-68ff9083ce58",
+      "title": "Current Agent Work",
+      "description": "Agent records a text annotation containing a concise markdown summary of its current ongoing tasks and context.",
+      "icon": "⚙️",
+      "color": "#e0e6ed",
+      "data": "timeline_work.jsonl"
+    }
+  ],
+  "recordsProcessed": "records_processed.jsonl"
+}
